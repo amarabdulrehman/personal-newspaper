@@ -1,5 +1,13 @@
 # 📰 Personal Newspaper — WhatsApp → ESP32 Thermal Printer
 
+[![Tests](https://github.com/amarabdulrehman/personal-newspaper/actions/workflows/test.yml/badge.svg)](https://github.com/amarabdulrehman/personal-newspaper/actions/workflows/test.yml)
+![ESP32](https://img.shields.io/badge/ESP32-C%2B%2B%20firmware-E7352C?logo=espressif&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers%20%2B%20D1-F38020?logo=cloudflare&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-voice%20%2B%20intent-4285F4?logo=googlegemini&logoColor=white)
+
+![Architecture: WhatsApp to a Cloudflare Worker relay, polled by the ESP32, which uses Gemini and prints on a thermal printer](docs/architecture.png)
+
+
 Every morning an ESP32 prints a personal newspaper on a 58mm thermal receipt
 printer: weather, daily habits, today's tasks and anything overdue. During the
 day you talk to it on WhatsApp, by text or voice note, and Gemini turns your
